@@ -22,7 +22,7 @@ if (venta > 50000) {
 	ventasSuperiores++;
 }
 
-if (venta- < 20000) {
+if (venta < 20000) {
 	ventasInferiores++;
 }
 
@@ -46,8 +46,8 @@ document.getElementById("resultado").innerHTML = `
 
 	<table>
 	    <tr>
-	       <td>resultado</td>
-           <td>valor</td>
+	       <th>resultado</th>
+           <th>valor</th>
 	    </tr>
 
 	<tr>
