@@ -1,0 +1,40 @@
+body {
+	font-family: arial;
+	background-color: #f1f3f5;
+	text-align: center;
+	margin: 0;
+	padding: 20px;
+}
+
+p {
+	font-size: 20px;
+	color: black;
+}
+
+h1{ 
+	font-size: 20px;
+	color: black;
+}
+
+table{
+	margin: 25px auto;
+	border-collapse: collapse;
+	width: 300px;
+	background-color: white;
+}
+
+th, td {
+	border: 1px solid #cccccc;
+	padding: 12px;
+}
+th {
+	background-color: #1f3c88;
+	color: white;
+}
+td {
+	background-color: white;
+    color: #333333;
+}
+#resultado {
+	margin-top: 20px;
+} 
